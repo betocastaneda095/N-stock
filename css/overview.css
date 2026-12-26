@@ -1,0 +1,31 @@
+:root{
+
+}
+
+
+.overview-page{
+    background-color:rgba(215, 214, 212, 0.82);
+    font-size:16px;
+    color:black;
+    height:100%;
+
+
+    display:grid;
+    grid-template-columns: 60% 1fr;
+    grid-template-rows:100%;
+
+
+    & #main-board{
+        grid-area:1 / 1 / 2 / 2;
+        display:grid;
+    }
+
+    & #secondary-board{
+        grid-area:1 / 2 / 2 / 3;
+        display:grid;
+    }
+}
+
+
+
+ 
