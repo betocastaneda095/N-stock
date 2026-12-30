@@ -1,0 +1,109 @@
+
+:root{
+    --secondary-background-color:transparent;
+    --terciary-background-color:white;
+}
+
+
+#catalog-overview{
+    height:100%;
+    width: 100%;
+    display:grid;
+    grid-template-rows: 50px 4fr 2fr;
+    grid-template-columns: 1fr;
+    gap:1rem;
+
+    .header{
+        grid-area: 1 / 1 / 2 / 2 ;
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        h2{
+            font-size:1.5rem;
+        }
+    }
+
+    & > .main-menu{
+        grid-area: 2 / 1 / 3 / 2 ;
+        background-color:var(--secondary-background-color);
+        border-radius:5px;
+
+
+        display:grid;
+        grid-template-columns:repeat(2,1fr);
+        grid-template-rows:repeat(2,1fr);
+        gap:0.5rem; 
+
+        & article{
+            background-color:var(--terciary-background-color);
+            border-radius:5px;
+            display:flex;
+            align-items:center;
+            justify-content: center;
+            flex-direction:column;
+            box-shadow:-1px 3px 5px 1px rgba(0,0,0,0.69);
+        }
+    }
+
+    & > .search-filters{
+        grid-area: 3 / 1 / 4 / 2 ;  
+        background-color:var(--secondary-background-color);
+        border-radius:10px;
+        padding:1rem;
+        display:flex;
+        flex-direction:column;
+        justify-content:flex-start;
+        align-items:center;
+    }
+}
+
+
+
+#catalog-page{
+ 
+    height:100%;
+    width:100%;
+    display:flex;
+    gap:5px;
+    padding:5px;
+    border-radius:10px;
+
+    #complete-inventory{
+        flex:1 1 80%;
+        height:98%;
+        flex-direction:column;
+        gap:5px;
+        overflow-y:scroll;
+        
+    }
+
+    .catalog-tools-table{
+        /* display:table-cell; */
+        border-collapse:separate;
+        border-radius:10px;
+        border-spacing:0.2rem;  
+        overflow:hidden;
+
+        & thead{
+            height:2rem;
+            border-radius:10px;
+            
+        }
+
+        .inv-element{
+            background-color:white;
+            color:black;
+            border-radius:10px;
+
+        }
+
+    }
+
+
+    #add-ons{
+        flex:0 1 20%;
+        height:98%;
+    }
+
+
+}

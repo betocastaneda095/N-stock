@@ -7,30 +7,44 @@
 }
 
 :root{
-    --primary-color:rgba(16, 193, 43, 0.65);
+    --primary-color:#003882;
     --secondary-color:rgba(194, 194, 194, 0.708);
     --terciary-color:#bd7d06;
     --secondary-text-color:#f0ffff;
     --secondary-color-text:rgb(124, 124, 124);
     --top-bar-background-color:white;
+    --input-focus-color:rgb(238, 238, 238);
+    
 
     
+
+
     
 }
+
+
 
 
         a{
         text-decoration:none;
         color:inherit;
+        
+        &:hover{
+            font-size:1.1rem;
+
+        }
 
     }
     ul,li{
         list-style:none;
+        &:hover{
+            font-size:1.1rem;
+        }
     }
 
 
 body{
-    font-family:Roboto;
+    font-family:nunito;
 
 
 
@@ -38,26 +52,32 @@ body{
 
 body > main{
     width: 100vw;
-    height:97vh;
+    height:100vh;
     display:grid;
-    grid-template-columns: minmax(180px,250px) 1fr;
+    grid-template-columns: minmax(180px,200px) 1fr;
     grid-template-rows:150px 1fr;
+    gap:0.3rem;
+    padding:0.2rem;
+    
+    
 }
 
 
 #aside-bar{
-    padding:1rem 2rem;
+    padding:1rem 1.5rem;
     background-color:var(--primary-color);
     grid-area:1 / 1 / 3 / 2;    
     display:flex;
     color:var(--secondary-text-color);
     flex-direction:column;
     gap:2rem;
+    border-radius:5px;
     & header{
         flex:0 1 50px;
         display:flex;
         align-items:center;
         gap:1rem;
+        
     }
     & .container{
         flex:0 1 auto;
@@ -111,6 +131,14 @@ body > main{
                 border-style:none;
                 border-radius:10px;
                 background-color:var(--secondary-color);
+                caret-color:black;
+                padding:10px;
+                &:focus{
+
+                    background-color:var(--input-focus-color);
+                    
+                
+                }
               }
             }
         }
@@ -178,6 +206,9 @@ body > main{
 #board{
     grid-area:2 / 2 / 3 / 3;
     background-color: var(--secondary-color);
+    border-radius:10px;
+    overflow:hidden;
+    padding:5px;
 
 }
 
